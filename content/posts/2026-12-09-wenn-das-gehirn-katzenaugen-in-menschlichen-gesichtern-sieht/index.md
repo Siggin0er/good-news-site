@@ -24,7 +24,4 @@ Karl und die Forschenden überarbeiteten die Bilder mehrfach. So lassen sich sei
 Duchaines Labor kontaktierten bereits mehr als 250 Menschen mit ähnlichen Gesichtsstörungen. Einige erhielten fälschlich eine psychiatrische Diagnose. Andere bekamen Antipsychotika.
 
 Der Fall zeigt: Das Gehirn verarbeitet Gesichter nicht wie eine Kamera. Erinnerungen können einzelne Merkmale in die aktuelle Wahrnehmung mischen. Die Studie erschien im Fachjournal Cortex.
-
-🔗 Quelle: https://www.sciencedaily.com/releases/2026/12/261208005142.htm
-
 🔗 **Quelle:** [https://www.sciencedaily.com/releases/2026/12/261208005142.htm](https://www.sciencedaily.com/releases/2026/12/261208005142.htm)
