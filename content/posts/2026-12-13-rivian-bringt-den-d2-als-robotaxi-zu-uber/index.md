@@ -17,7 +17,7 @@ Dieser Gegensatz ist strategisch wichtig. Rivian muss zeigen, dass seine Outdoor
 
 Ein autonomer Fahrdienst liefert reale Daten aus vielen Fahrten. Diese Daten helfen, Assistenzsysteme und Flottenbetrieb weiterzuentwickeln. Gleichzeitig erreicht Rivian Fahrgäste, die bislang kein Elektroauto besitzen.
 
-Der Start liegt noch in der Zukunft. Zwischen der Vorstellung des D2 und dem Einsatz im Jahr 2028 liegen mehrere Entwicklungsjahre. Rivian muss Sicherheit, Zulassung, Wartung und Flottenzuverlässigkeit beweisen.
+Der Start liegt in der Zukunft. Zwischen der Vorstellung des D2 und dem Einsatz im Jahr 2028 liegen Entwicklungsjahre. Rivian muss Sicherheit, Zulassung, Wartung und Flottenzuverlässigkeit beweisen.
 
 TechCrunch beschreibt die Analyse mit 855 Wörtern. Im Mittelpunkt steht weniger ein fertiges Produkt. Es geht um Rivians möglichen Wandel vom Abenteuerauto zur Mobilitätsplattform.
 
