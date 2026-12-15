@@ -21,6 +21,4 @@ Wichtig ist die Einordnung: Die Studie verwirft nicht die gesamte Chemie. Sie ze
 
 Spannend finde ich den methodischen Punkt. Ein etabliertes Modell bleibt nützlich, solange es Beobachtungen zuverlässig beschreibt. Stimmen Modell und Daten nicht mehr überein, muss die Erklärung präziser werden.
 
-Die Arbeit erinnert daran, dass Lehrbuchwissen nicht unveränderlich ist. Selbst Grundbegriffe können sich durch bessere Berechnungen weiterentwickeln. Davon profitieren Forschung, Unterricht und letztlich unser Verständnis chemischer Reaktionen.
-
 🔗 **Quelle:** [https://www.sciencedaily.com/releases/2026/12/261214203256.htm](https://www.sciencedaily.com/releases/2026/12/261214203256.htm)
